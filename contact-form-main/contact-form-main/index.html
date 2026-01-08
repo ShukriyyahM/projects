@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&family=Karla:ital,wght@0,200..800;1,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Frontend Mentor | Contact form</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body>
+    <section class="container">
+      <h1>Contact Us</h1>
+      <form>
+        <div class="Heading">
+          <div class="headings">
+            <label for="first name">
+              First Name *<br />
+              <input
+                type="text"
+                name="First name"
+                value="John"
+                placeholder="Enter your first name"
+                required
+              />
+            </label>
+          </div>
+          <br />
+          <div class="headings">
+            <label for="last name">
+              Last Name *<br />
+              <input
+                type="text"
+                name="Last Name"
+                placeholder="Enter your lastname"
+                required
+              />
+            </label>
+          </div>
+        </div>
+        <br />
+        <div>
+          <label
+            >Email Address *<br />
+            <input
+              type="email"
+              name="email"
+              placeholder="Enter your email address"
+              id="email"
+              required
+            />
+          </label>
+        </div>
+        <br />
+        <div class="query-section">
+          <label class="query-title">Query Type *</label> <br />
+          <div class="query-options">
+            <label class="query-box">
+              <input type="radio" name="query" required />
+              <span>General Enquiry</span>
+            </label>
+            <br />
+            <label class="query-box">
+              <input type="radio" name="query" required />
+              <span>Support Request</span>
+            </label>
+          </div>
+        </div>
+        <br />
+        <div>
+          <label for="message"
+            >Message *<br />
+            <textarea rows="6" placeholder="Write your message here" required>
+            </textarea>
+          </label>
+        </div>
+        <br />
+        <div>
+          <label>
+            <input type="checkbox" required />
+            I consent to being contacted by the team *</label
+          >
+        </div>
+        <br />
+        <button type="submit">Submit</button>
+      </form>
+      <footer>
+        <div class="attribution">
+          Challenge by
+          <a href="https://www.frontendmentor.io?ref=challenge"
+            >Frontend Mentor</a
+          >. Coded by <a href="#">Shukriyyah Muslimah</a>.
+        </div>
+      </footer>
+    </section>
+  </body>
+</html>
